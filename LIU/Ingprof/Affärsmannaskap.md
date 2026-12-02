@@ -8,9 +8,7 @@ Till rollen som produktägare har jag flera relevanta egenskaper som skulle bidr
 
 Från denna erfarenhet tar jag med mig att frågor är väldigt bra under en arbetsintervju även om man egentligen inte har några frågor då det är ett sätt att vissa engagemang och befästa sig själv i minnet hos den som rekryterar. Om man dessutom kan få till en tekniskt relevant fråga som de har svårt att svara på kan det vara ett sätt att visa förståelse för området samtidigt som man tvingar rekryteraren att tänka efter vilket befäster minnet hos dem. I övrigt för att lyckas med intervjun är det viktigt att vara förberedd och då främst genom att fundera över vilka frågor rekryteraren kan tänkas ställ och förbereda svar på de frågorna. I allt rekryterings material verkar det dessutom vara viktigt att fokusera på de erfarenheter och expertiser man har som är relevanta för just den tjänsten man söker samt även göra tydligt varför de är relevanta. Detta verkar vara så viktigt att man till och med ska skriva om sitt CV för att särskilt belysa de delar av sina erfarenheter som gör en lämpad för rollen. I mitt fall skulle det innebära att ta bort information om exempelvis när jag jobbade på ICA men behålla mycket information om mitt ledarskap inom försvarsmakten. Dessa slutsatser anser jag att alla ingenjörer kan dra nytta av vid jobb sökande.
 
-
-
-
+Mina slutsatser ger mig en tydlig handlingsplan framåt. Nästa gång jag söker ett jobb ska jag anpassa mitt CV i förväg och fortsätta förbereda mig inför intervju med bland annat frågor om företaget och positionen jag söker till. På så sätt kommer jag kunna befästa mig själv som en stark kandidat som rekryteraren kommer ihåg.
 
 
 \*pionjärer arbetar huvudsakligen med fältarbeten, alltså formandet av den fysiska världen till sin egen fördel genom grävning, sågning, sprängning, minering m.m. En tropp är 2 grupper ca 16 soldater
