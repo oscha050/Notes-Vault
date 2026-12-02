@@ -1,1 +1,6 @@
-Jag sökte tjänsten som produktägare hos Zåftsecure IT
+Jag sökte tjänsten som produktägare hos Zåftsecure-IT. Jag upplevde att intervjun gick väldigt bra och GR-studenternas återkoppling reflekterar det också. Det jag tar med mig mest från intervjun är att ställa frågor i framtida intervjuer också.
+
+Under intervjun kände jag mig till en början lugn men efterhand kände jag mig lite stressad. Jag tänkte på hur jag skulle förmedla alla kompetenser jag har förvärvat mig under åren och hur jag skulle belysa de enligt mig viktigaste delarna av mitt CV för dem. Jag försökte hålla "ögonkontakt" genom intervjun och hålla mig centrerat i bild samtidigt som jag gestikulera lite för att punktera vad jag försökte säga.
+
+Jag valde rollen som produktägare då jag tycker om ledarskap och har flera tidigare erfarenheter som lägger en bra grund för den sortens roll. Backend rollen valde jag bort för att jag tänkte att jag skulle sticka ut mer med produktägarrollen av två anledningar. Den första anledningen är att jag tror att färre personer skulle söka den rollen baserat på att våran utbildning känns mer riktad mot utvecklare. Den andra anledning är mina tidigare erfarenheter såsom troppchef i försvaret som gör mig till en starkare kandidat för produktägare men inte påverkar lika mycket för backend utvecklare. Min upplevelse av intervjun stämmer väl överens med återkopplingen jag fick då HR-studenterna var väldigt positiva till hur jag hade presterat.
+
