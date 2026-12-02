@@ -1,3 +1,5 @@
+**TDDD91 - Oscar Hallbeck**
+
 Jag sökte tjänsten som produktägare hos Zåftsecure-IT. Jag upplevde att intervjun gick väldigt bra och GR-studenternas återkoppling reflekterar det också. Det jag tar med mig mest från intervjun är att ställa frågor i framtida intervjuer också.
 
 Under intervjun kände jag mig till en början lugn men efterhand kände jag mig lite stressad. Jag tänkte på hur jag skulle förmedla alla kompetenser jag har förvärvat under åren och hur jag skulle belysa de, enligt mig viktigaste delarna av mitt CV för dem. Jag försökte hålla "ögonkontakt" genom intervjun och hålla mig centrerat i bild samtidigt som jag gestikulera lite för att understryka det jag försökte säga.
